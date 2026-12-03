@@ -1,0 +1,128 @@
+/* ===== Estilo próprio do site ===== */
+:root {
+    --cor-primaria: #0d6efd;
+    --cor-moodle: #f98012;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; /* compensa o menu fixo */
+}
+
+body {
+    padding-top: 56px; /* altura do menu fixo */
+}
+
+/* Banner da página inicial */
+.hero {
+    background: linear-gradient(135deg, #0b1f3a 0%, #0d6efd 100%);
+    color: #fff;
+    padding: 6rem 0 5rem;
+}
+
+.hero .foto {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, .3);
+    background: rgba(255, 255, 255, .15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+}
+
+.secao {
+    padding: 4rem 0;
+}
+
+.secao-titulo {
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+/* Cards dos plugins */
+.card-plugin {
+    transition: transform .2s, box-shadow .2s;
+    border-top: 4px solid var(--cor-moodle);
+}
+
+.card-plugin:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .15);
+}
+
+.badge-disciplina {
+    font-size: .95rem;
+    font-weight: 500;
+}
+
+/* Cards de contato */
+.card-contato {
+    transition: transform .2s;
+}
+
+.card-contato:hover {
+    transform: scale(1.03);
+}
+
+.card-contato .icone {
+    font-size: 3rem;
+}
+
+.cor-whatsapp { color: #25d366; }
+.cor-linkedin { color: #0a66c2; }
+.cor-youtube  { color: #ff0000; }
+
+.btn-whatsapp {
+    background: #25d366;
+    color: #fff;
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5b;
+    color: #fff;
+}
+
+.btn-linkedin {
+    background: #0a66c2;
+    color: #fff;
+}
+
+.btn-linkedin:hover {
+    background: #08529c;
+    color: #fff;
+}
+
+/* Botão flutuante do WhatsApp */
+.whatsapp-flutuante {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .3);
+    z-index: 1000;
+    transition: transform .2s;
+}
+
+.whatsapp-flutuante:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* Botão "voltar ao topo" (controlado pelo jQuery) */
+#voltarTopo {
+    position: fixed;
+    right: 24px;
+    bottom: 90px;
+    display: none;
+    z-index: 1000;
+}
