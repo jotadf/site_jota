@@ -18,7 +18,7 @@ define('SITE_DESCRICAO', 'Professor de TI na Escola Técnica de Brasília e dese
 // WhatsApp: somente números, com código do país (55) e DDD (61). Ex.: 5561999999999
 define('WHATSAPP_NUMERO', '5561998242656');
 define('WHATSAPP_MENSAGEM', 'Olá, Prof. Jota! Vim pelo seu site.');
-define('LINKEDIN_URL', 'https://www.linkedin.com/in/SEU-PERFIL/');
+define('LINKEDIN_URL', 'https://www.linkedin.com/in/jotadf');
 define('YOUTUBE_URL', 'https://www.youtube.com/@jotadf');
 
 // Monta o link do WhatsApp (wa.me) com a mensagem inicial
